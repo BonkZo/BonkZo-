@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BonkZo Fitness | Gym in Chhapraula, Noida</title>
+  <meta name="description" content="BonkZo Fitness is a gym in Chhapraula, Noida, near Modern Railway City Road. Strength training, cardio and personal coaching.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="#top" class="logo">BonkZo</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav id="mainNav" class="main-nav">
+      <a href="#programs">Programs</a>
+      <a href="#timings">Timings</a>
+      <a href="#plans">Plans</a>
+      <a href="#contact" class="nav-cta">Join now</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="plate plate-a" aria-hidden="true"></div>
+      <div class="plate plate-b" aria-hidden="true"></div>
+      <div class="hero-text">
+        <h1>Lift today.<br>Feel it tomorrow.</h1>
+        <p>BonkZo Fitness is a neighbourhood gym in Chhapraula, Noida, with free weights, cardio machines and coaches who track your progress.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Book a free trial</a>
+          <a href="#programs" class="btn btn-ghost">See programs</a>
+        </div>
+      </div>
+
+      <div class="rep-card" aria-label="Rep counter">
+        <p class="rep-label">Try it: count your reps</p>
+        <p class="rep-count" id="repCount" aria-live="polite">0</p>
+        <p class="rep-message" id="repMessage">Tap the button to start your set.</p>
+        <div class="rep-buttons">
+          <button class="btn btn-primary" id="repAdd">Add rep</button>
+          <button class="btn btn-ghost" id="repReset">Reset</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="strip" aria-hidden="true">
+      <div class="strip-track">
+        <span>Strength</span><span>Cardio</span><span>Fat loss</span><span>Coaching</span><span>BonkZo Fitness</span>
+        <span>Strength</span><span>Cardio</span><span>Fat loss</span><span>Coaching</span><span>BonkZo Fitness</span>
+      </div>
+    </div>
+
+    <!-- Programs -->
+    <section class="section" id="programs">
+      <h2>Programs</h2>
+      <p class="section-intro">Pick the one that matches your goal. Coaches adjust each plan as you improve.</p>
+      <div class="program-grid">
+        <article class="program">
+          <h3>Strength training</h3>
+          <p>Barbells, dumbbells and racks. Build muscle with a plan that adds weight week by week.</p>
+        </article>
+        <article class="program">
+          <h3>Fat loss</h3>
+          <p>Cardio and strength combined with simple diet guidance you can follow every day.</p>
+        </article>
+        <article class="program">
+          <h3>Personal coaching</h3>
+          <p>One-on-one sessions with a trainer who checks your form and sets your targets.</p>
+        </article>
+        <article class="program">
+          <h3>Beginner start</h3>
+          <p>New to the gym? Learn the machines and basic lifts in your first two weeks.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Timings -->
+    <section class="section section-dark" id="timings">
+      <h2>Timings</h2>
+      <p class="section-intro">Replace these with your real gym hours.</p>
+      <ul class="timing-list">
+        <li><span>Monday to Saturday, morning</span><strong>6:00 am to 10:00 am</strong></li>
+        <li><span>Monday to Saturday, evening</span><strong>5:00 pm to 10:00 pm</strong></li>
+        <li><span>Sunday</span><strong>7:00 am to 12:00 pm</strong></li>
+      </ul>
+    </section>
+
+    <!-- Plans -->
+    <section class="section" id="plans">
+      <h2>Membership plans</h2>
+      <p class="section-intro">Add your real prices before publishing.</p>
+      <div class="plan-grid">
+        <article class="plan">
+          <h3>Monthly</h3>
+          <p class="price">₹ ____</p>
+          <ul>
+            <li>Full gym access</li>
+            <li>Cardio and weights</li>
+            <li>Beginner orientation</li>
+          </ul>
+          <a href="#contact" class="btn btn-ghost">Choose monthly</a>
+        </article>
+        <article class="plan plan-featured">
+          <h3>Quarterly</h3>
+          <p class="price">₹ ____</p>
+          <ul>
+            <li>Everything in Monthly</li>
+            <li>Workout plan</li>
+            <li>Monthly body check</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Choose quarterly</a>
+        </article>
+        <article class="plan">
+          <h3>Yearly</h3>
+          <p class="price">₹ ____</p>
+          <ul>
+            <li>Everything in Quarterly</li>
+            <li>Diet guidance</li>
+            <li>Lowest cost per month</li>
+          </ul>
+          <a href="#contact" class="btn btn-ghost">Choose yearly</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-dark" id="contact">
+      <h2>Visit or message us</h2>
+      <div class="contact-wrap">
+        <div class="contact-info">
+          <p><strong>Address</strong><br>BonkZo Fitness, Chhapraula, near Modern Railway City Road, Noida, Gautam Buddha Nagar, Uttar Pradesh, India</p>
+          <p><strong>Phone</strong><br>+91 00000 00000</p>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" required autocomplete="name">
+
+          <label for="goal">Your goal</label>
+          <select id="goal" name="goal" required>
+            <option value="">Select a goal</option>
+            <option>Build muscle</option>
+            <option>Lose fat</option>
+            <option>Personal coaching</option>
+            <option>Just getting started</option>
+          </select>
+
+          <label for="message">Message (optional)</label>
+          <textarea id="message" name="message" rows="3"></textarea>
+
+          <button type="submit" class="btn btn-primary">Send on WhatsApp</button>
+          <p class="form-note" id="formNote" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> BonkZo Fitness, Chhapraula, Noida.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
